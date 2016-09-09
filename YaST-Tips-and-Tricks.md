@@ -18,7 +18,7 @@ sudo umount /var/tmp/build-root/
 
 1GB is enough for vast majority of YaST packages but in some cases you might need to use a bigger RAM disk.
 
-Note: `rake osc:build` uses a directory depending on the build target, e.g. `/var/tmp/build-root-openSUSE_Factory` or `/var/tmp/build-root-SLE-12-SP2-GA`. So adapt the command accordingly or use
+Note: `rake osc:build` uses a directory depending on the build target, e.g. `/var/tmp/build-root-openSUSE_Factory` or `/var/tmp/build-root-SLE-12-SP2-GA`. So adapt the mount command accordingly or use
 `rake osc:build["--root=/var/tmp/build-root/"]` command for building.
 
 
@@ -45,9 +45,7 @@ See the [targets.yml](https://github.com/yast/yast-rake/blob/master/data/targets
 mkdud --create dud.cpio.gz --dist sle12 my_updated_package.rpm
 ```
 
-Including a new `control.xml`:
-
-Put it into `inst-sys` directory, then use
+To include a new `control.xml` put it into `inst-sys` directory and then use
 ```
 mkdud --create dud.cpio.gz --dist sle12 my_updated_package.rpm inst-sys
 ```
@@ -56,7 +54,7 @@ mkdud --create dud.cpio.gz --dist sle12 my_updated_package.rpm inst-sys
 
 ## YaST Installation Theme
 
-Using YaST installation theme in a running system:
+Using the YaST installation theme in a running system:
 
 ```shell
 Y2STYLE=installation.qss yast2 repositories
