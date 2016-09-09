@@ -50,6 +50,19 @@ To include a new `control.xml` put it into `inst-sys` directory and then use
 mkdud --create dud.cpio.gz --dist sle12 my_updated_package.rpm inst-sys
 ```
 
+# Code
+
+## Conflicting Class Names
+
+Unfortunately there are some YaST class names which conflict with the native Ruby classes.
+If you need to use the Ruby classes you usually need to fully qualify the name with a double colon, e.g. `::String`.
+
+Be careful when referring to classes
+
+- `String`
+- `FileUtils`
+- ???
+
 # YaST at Run Time
 
 ## YaST Installation Theme
