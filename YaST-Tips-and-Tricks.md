@@ -25,11 +25,13 @@ Note: `rake osc:build` uses a directory depending on the build target, e.g. `/va
 ### Build an YaST Package Chain from Sources
 
 If you change several YaST packages at once and you need to build the RPMs
-with the new packages use `-k` (keep) and `-p` (prefer) `osc` options:
+with the new packages use `-k` (keep) and `-p` (prefer) `osc` options for each package:
 
 ```
 rake osc:build["-k /tmp/new_packages -p /tmp/new_packages"]
 ```
+
+You need to build the packages in the correct build dependency.
 
 ### Using a Different Build Target
 
@@ -57,7 +59,7 @@ mkdud --create dud.cpio.gz --dist sle12 my_updated_package.rpm inst-sys
 Unfortunately there are some YaST class names which conflict with the native Ruby classes.
 If you need to use the Ruby classes you usually need to fully qualify the name with a double colon, e.g. `::String`.
 
-Be careful when referring to classes
+Be careful when referring to these classes:
 
 - `String`
 - `FileUtils`
@@ -106,7 +108,7 @@ See these blog posts:
 - http://blog.ladslezak.cz/2016/01/18/recording-screencast-in-linux/
 - http://blog.ladslezak.cz/2016/09/08/editing-screencast/
 
-## Attaching a Screenshot
+## Attaching a Screenshot at GitHub
 
 You can attach images and screenshots to GitHub README and Wiki. The problem
 is where to store the images. You can store them directly [in the Git repository](
