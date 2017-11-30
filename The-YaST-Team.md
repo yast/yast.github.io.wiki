@@ -1,0 +1,36 @@
+# The YaST Team
+
+Here is the list of the core YaST team members. The table contains name mapping
+for several services used  by the team.
+
+<!-- Suggested sorting: sort the lines by real name (the first name) -->
+
+| Real Name                                 | Email/[Bugzilla][2]           | [IRC][1]       | [GitHub](https://github.com)                    | [Trello](https://trello.com)                              |
+| ----------------------------------------- | ----------------------------- | -------------- | ----------------------------------------------- | --------------------------------------------------------- |
+| ![3] Ladislav Slezák                           | lslezak@suse.com              | lslezak        | [lslezak](https://github.com/lslezak/)          | [ladislavslezak](https://trello.com/ladislavslezak)       |
+
+
+## Contact Persons for Certain Key Areas
+
+*This does not list all areas the YaST team covers, and the other way round,
+it does not list the only knowledege of the persons listed here.*
+
+*:warning: Please, do not assign newly reported bugs directly to these persons, use the
+default (yast2-maintainers) account.*
+
+<!-- Put the more important topics at the top, use the IRC name, follow this template:
+- area : *name1*, *name2*, ...
+-->
+
+- YaST installer (the framework): *lslezak*
+- Package management: *lslezak*
+- SLE registration, online migration: *lslezak*
+- Travis integration: *lslezak*
+- Jenkins setup, package autosubmisison: *lslezak*
+- OBS/IBS setup: *lslezak*
+- yast.github.io/yast.opensuse.org: *lslezak*
+
+
+[1]: https://webchat.freenode.net/?channels=%23yast
+[2]: https://bugzilla.suse.com
+[3]: https://www.gravatar.com/avatar/13783c7ea3ff4610561f68b0131e0210?s=30
