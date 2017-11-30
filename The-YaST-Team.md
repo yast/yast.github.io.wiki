@@ -3,7 +3,7 @@
 Here is the list of the core YaST team members. The table contains name mapping
 for several services used  by the team.
 
-<!-- Suggested sorting: sort the lines by real name (the first name) -->
+<!-- Sort the lines by real name (the first name), the avatar is optional -->
 
 | Real Name                                 | Email/[Bugzilla][2]           | [IRC][1]       | [GitHub](https://github.com)                    | [Trello](https://trello.com)                              |
 | ----------------------------------------- | ----------------------------- | -------------- | ----------------------------------------------- | --------------------------------------------------------- |
