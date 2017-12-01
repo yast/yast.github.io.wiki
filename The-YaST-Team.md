@@ -39,4 +39,4 @@ default (yast2-maintainers) account.*
 [2]: https://bugzilla.suse.com
 [3]: https://www.gravatar.com/avatar/13783c7ea3ff4610561f68b0131e0210?s=30
 [4]: https://trello-avatars.s3.amazonaws.com/83c40cd4b16ebf423a1d63e0c8812083/30.png
-[5]: https://trello-avatars.s3.amazonaws.com/19707d920474f21c8f5d040be9c39c33/170.png
+[5]: https://trello-avatars.s3.amazonaws.com/19707d920474f21c8f5d040be9c39c33/30.png
