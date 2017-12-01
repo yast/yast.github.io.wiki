@@ -9,8 +9,7 @@ for several services used  by the team.
 | ----------------------------------------- | ----------------------------- | -------------- | ----------------------------------------------- | --------------------------------------------------------- |
 | ![3] Ladislav Slezák                           | lslezak@suse.com              | lslezak        | [lslezak](https://github.com/lslezak/)          | [ladislavslezak](https://trello.com/ladislavslezak)       |
 | ![4] Knut Anderssen | kanderssen@suse.com | teclator | [teclator](https://github.com/teclator/) | [teclator](https://trello.com/teclator) |
-|
-| ![4] Gilson Souza | gsouza@suse.com | gilson | [gilsonsouza](https://github.com/gilsonsouza/) | [gilsonsouza11](https://trello.com/gilsonsouza11) |
+| ![5] Gilson Souza | gsouza@suse.com | gilson | [gilsonsouza](https://github.com/gilsonsouza/) | [gilsonsouza11](https://trello.com/gilsonsouza11) |
 
 ## Contact Persons for Certain Key Areas
 
@@ -40,3 +39,4 @@ default (yast2-maintainers) account.*
 [2]: https://bugzilla.suse.com
 [3]: https://www.gravatar.com/avatar/13783c7ea3ff4610561f68b0131e0210?s=30
 [4]: https://trello-avatars.s3.amazonaws.com/83c40cd4b16ebf423a1d63e0c8812083/30.png
+[5]: https://trello-avatars.s3.amazonaws.com/19707d920474f21c8f5d040be9c39c33/170.png
