@@ -8,7 +8,7 @@ for several services used  by the team.
 | Real Name                                 | Email/[Bugzilla][2]           | [IRC][1]       | [GitHub](https://github.com)                    | [Trello](https://trello.com)                              |
 | ----------------------------------------- | ----------------------------- | -------------- | ----------------------------------------------- | --------------------------------------------------------- |
 | ![3] Ladislav Slezák                           | lslezak@suse.com              | lslezak        | [lslezak](https://github.com/lslezak/)          | [ladislavslezak](https://trello.com/ladislavslezak)       |
-| ![4] Knut A. Anderssen González | kanderssen@suse.com | teclator | [teclator](https://github.com/teclator/) | [teclator](https://trello.com/teclator)
+| ![4] Knut Anderssen | kanderssen@suse.com | teclator | [teclator](https://github.com/teclator/) | [teclator](https://trello.com/teclator) |
 
 
 ## Contact Persons for Certain Key Areas
@@ -24,6 +24,8 @@ default (yast2-maintainers) account.*
 -->
 
 - YaST installer (the framework): *lslezak*
+- YaST network: *teclator*
+- YaST firewall: *teclator*
 - Package management: *lslezak*
 - SLE registration, online migration: *lslezak*
 - Travis integration: *lslezak*
