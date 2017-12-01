@@ -28,6 +28,7 @@ default (yast2-maintainers) account.*
 - Travis integration: *lslezak*
 - Jenkins setup, package autosubmisison: *lslezak*
 - OBS/IBS setup: *lslezak*
+- Docker (in general), DockerHub: *lslezak*
 - yast.github.io/yast.opensuse.org: *lslezak*
 
 
