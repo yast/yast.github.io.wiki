@@ -11,7 +11,7 @@ for several services used  by the team.
 | ![4] Knut Anderssen | kanderssen@suse.com | teclator | [teclator](https://github.com/teclator/) | [teclator](https://trello.com/teclator) |
 | ![5] Gilson Souza | gsouza@suse.com | gilson | [gilsonsouza](https://github.com/gilsonsouza/) | [gilsonsouza11](https://trello.com/gilsonsouza11) |
 | Josef Reidinger | jreidinger@suse.com | jreidinger | [jreidinger](https://github.com/jreidinger/) | [josefreidinger](https://trello.com/josefreidinger) |
-| ![6] Imobach González | igonzalezsosa@suse.com | imobach | [imobachgs](https://github.com/imobachgs/) | [imobach] | [imobachgs](https://trello.com/imobachgonzalezsosa) |
+| ![6] Imobach González | igonzalezsosa@suse.com | imobach | [imobachgs](https://github.com/imobachgs/) | [imobachgonzalezsosa](https://trello.com/imobachgonzalezsosa) |
 
 ## Contact Persons for Certain Key Areas
 
