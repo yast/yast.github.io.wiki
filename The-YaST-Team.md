@@ -11,6 +11,7 @@ for several services used  by the team.
 | ![4] Knut Anderssen | kanderssen@suse.com | teclator | [teclator](https://github.com/teclator/) | [teclator](https://trello.com/teclator) |
 | ![5] Gilson Souza | gsouza@suse.com | gilson | [gilsonsouza](https://github.com/gilsonsouza/) | [gilsonsouza11](https://trello.com/gilsonsouza11) |
 | Josef Reidinger | jreidinger@suse.com | jreidinger | [jreidinger](https://github.com/jreidinger/) | [josefreidinger](https://trello.com/josefreidinger) |
+| ![6] Imobach González | igonzalezsosa@suse.com | imobach | [imobachgs](https://github.com/imobachgs/) | [imobach] | [imobachgs](https://trello.com/imobachgonzalezsosa) |
 
 ## Contact Persons for Certain Key Areas
 
@@ -30,18 +31,21 @@ default (yast2-maintainers) account.*
 - Package management: *lslezak*
 - SLE registration, online migration: *lslezak*
 - Travis integration: *lslezak*
-- Jenkins setup, package autosubmisison: *lslezak*, *jreidinger*
-- OBS/IBS setup: *lslezak*, *jreidinger*
-- Docker (in general), DockerHub: *lslezak*
+- Jenkins setup, package autosubmisison: *lslezak*, *jreidinger*, *imobachgs*
+- OBS/IBS setup: *lslezak*, *jreidinger*, *imobachgs*
+- Docker (in general), DockerHub: *lslezak*, *imobachgs*
 - yast.github.io/yast.opensuse.org: *lslezak*
 - Bootloader: *jreidinger*
 - ntp-client: *jreidinger*
 - CWM: jreidinger
 - ruby-bindings: *jreidinger*
 - yast2 core: *jreidinger*
+- AutoYaST: *imobachgs*
+- YaST Configuration Management: *imobachgs*
 
 [1]: https://webchat.freenode.net/?channels=%23yast
 [2]: https://bugzilla.suse.com
 [3]: https://www.gravatar.com/avatar/13783c7ea3ff4610561f68b0131e0210?s=30
 [4]: https://trello-avatars.s3.amazonaws.com/83c40cd4b16ebf423a1d63e0c8812083/30.png
 [5]: https://trello-avatars.s3.amazonaws.com/19707d920474f21c8f5d040be9c39c33/30.png
+[6]: https://avatars0.githubusercontent.com/u/15836?s=30
