@@ -10,6 +10,7 @@ for several services used  by the team.
 | ![3] Ladislav Slezák                           | lslezak@suse.com              | lslezak        | [lslezak](https://github.com/lslezak/)          | [ladislavslezak](https://trello.com/ladislavslezak)       |
 | ![4] Knut Anderssen | kanderssen@suse.com | teclator | [teclator](https://github.com/teclator/) | [teclator](https://trello.com/teclator) |
 | ![5] Gilson Souza | gsouza@suse.com | gilson | [gilsonsouza](https://github.com/gilsonsouza/) | [gilsonsouza11](https://trello.com/gilsonsouza11) |
+| Josef Reidinger | jreidinger@suse.com | jreidinger | [jreidinger](https://github.com/jreidinger/) | [josefreidinger](https://trello.com/josefreidinger) |
 
 ## Contact Persons for Certain Key Areas
 
@@ -23,17 +24,21 @@ default (yast2-maintainers) account.*
 - area : *name1*, *name2*, ...
 -->
 
-- YaST installer (the framework): *lslezak*
+- YaST installer (the framework): *lslezak*, *jreidinger*
 - YaST network: *teclator*
 - YaST firewall: *teclator*
 - Package management: *lslezak*
 - SLE registration, online migration: *lslezak*
 - Travis integration: *lslezak*
-- Jenkins setup, package autosubmisison: *lslezak*
-- OBS/IBS setup: *lslezak*
+- Jenkins setup, package autosubmisison: *lslezak*, *jreidinger*
+- OBS/IBS setup: *lslezak*, *jreidinger*
 - Docker (in general), DockerHub: *lslezak*
 - yast.github.io/yast.opensuse.org: *lslezak*
-
+- Bootloader: *jreidinger*
+- ntp-client: *jreidinger*
+- CWM: jreidinger
+- ruby-bindings: *jreidinger*
+- yast2 core: *jreidinger*
 
 [1]: https://webchat.freenode.net/?channels=%23yast
 [2]: https://bugzilla.suse.com
