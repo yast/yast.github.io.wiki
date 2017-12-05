@@ -14,6 +14,8 @@ for several services used  by the team.
 | ![6] Imobach González | igonzalezsosa@suse.com | imobach | [imobachgs](https://github.com/imobachgs/) | [imobachgonzalezsosa](https://trello.com/imobachgonzalezsosa) |
 | ![7] Ancor González | ancor@suse.com | ancorgs | [ancorgs](https://github.com/ancorgs/) | [ancorgs](https://trello.com/ancorgs) |
 | ![8] José Iván López | jlopez@suse.com | jilopez | [joseivanlopez](https://github.com/joseivanlopez/) | [joseivanlg](https://trello.com/joseivanlg) |
+| ![9] Stefan Hundhammer | shundhammer@suse.de | HuHa | [shundhammer](https://github.com/shundhammer/) | [shundhammer](https://trello.com/shundhammer) |
+
 
 ## Contact Persons for Certain Key Areas
 
@@ -55,3 +57,4 @@ default (yast2-maintainers) account.*
 [6]: https://avatars0.githubusercontent.com/u/15836?s=30
 [7]: http://www.gravatar.com/avatar/fe8778f5ad62ed14be69eda1559501db?s=30
 [8]: http://www.gravatar.com/avatar/8ba33bdb9e94b501a33d67933e9a4a65?s=30
+[9]: https://trello-avatars.s3.amazonaws.com/fd33191a1a3c7f8326bd5952741f444a/30.png
