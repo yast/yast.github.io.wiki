@@ -15,6 +15,7 @@ for several services used  by the team.
 | ![7] Ancor González | ancor@suse.com | ancorgs | [ancorgs](https://github.com/ancorgs/) | [ancorgs](https://trello.com/ancorgs) |
 | ![8] José Iván López | jlopez@suse.com | jilopez | [joseivanlopez](https://github.com/joseivanlopez/) | [joseivanlg](https://trello.com/joseivanlg) |
 | ![9] Stefan Hundhammer | shundhammer@suse.de | HuHa | [shundhammer](https://github.com/shundhammer/) | [shundhammer](https://trello.com/shundhammer) |
+| Martin Vidner | mvidner@suse.com | mvidner | [mvidner](https://github.com/mvidner) | [martinvidner](https://trello.com/martinvidner) |
 
 
 ## Contact Persons for Certain Key Areas
