@@ -54,3 +54,4 @@ default (yast2-maintainers) account.*
 [5]: https://trello-avatars.s3.amazonaws.com/19707d920474f21c8f5d040be9c39c33/30.png
 [6]: https://avatars0.githubusercontent.com/u/15836?s=30
 [7]: http://www.gravatar.com/avatar/fe8778f5ad62ed14be69eda1559501db?s=30
+[8]: http://www.gravatar.com/avatar/8ba33bdb9e94b501a33d67933e9a4a65?s=80
