@@ -16,6 +16,7 @@ for several services used  by the team.
 | ![8] José Iván López | jlopez@suse.com | jilopez | [joseivanlopez](https://github.com/joseivanlopez/) | [joseivanlg](https://trello.com/joseivanlg) |
 | ![9] Stefan Hundhammer | shundhammer@suse.de | HuHa | [shundhammer](https://github.com/shundhammer/) | [shundhammer](https://trello.com/shundhammer) |
 | Martin Vidner | mvidner@suse.com | mvidner | [mvidner](https://github.com/mvidner) | [martinvidner](https://trello.com/martinvidner) |
+| Michal Filka | mfilka@suse.com | mfilka | [mchf](https://github.com/mchf) | [michalfilka](https://trello.com/michalfilka) |
 
 
 ## Contact Persons for Certain Key Areas
@@ -31,8 +32,8 @@ default (yast2-maintainers) account.*
 -->
 
 - YaST installer (the framework): *lslezak*, *jreidinger*
-- YaST network: *teclator*
-- YaST firewall: *teclator*
+- YaST network: *mchf*, *teclator*
+- YaST firewall: *teclator*, *mchf*
 - Package management: *lslezak*
 - SLE registration, online migration: *lslezak*
 - Travis integration: *lslezak*
