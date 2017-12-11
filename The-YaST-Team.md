@@ -17,6 +17,7 @@ for several services used  by the team.
 | ![9] Stefan Hundhammer | shundhammer@suse.de | HuHa | [shundhammer](https://github.com/shundhammer/) | [shundhammer](https://trello.com/shundhammer) |
 | Martin Vidner | mvidner@suse.com | mvidner | [mvidner](https://github.com/mvidner) | [martinvidner](https://trello.com/martinvidner) |
 | Michal Filka | mfilka@suse.com | mchf | [mchf](https://github.com/mchf) | [michalfilka](https://trello.com/michalfilka) |
+| Arvin Schnell | aschnell@suse.com | arvin | [aschnell](https://github.com/aschnell/) | [aschnell](https://trello.com/aschnell) |
 
 
 ## Contact Persons for Certain Key Areas
@@ -49,7 +50,9 @@ default (yast2-maintainers) account.*
 - AutoYaST: *imobachgs*
 - YaST Configuration Management: *imobachgs*
 - Storage (partitioner, partitioning proposal, etc.): *ancorgs*, *jilopez*
+- Storage (libstorage-ng): *aschnell*
 - YaST2-Country (keyboard, language, etc.): *ancorgs*
+- snapper: *aschnell*
 
 [1]: https://webchat.freenode.net/?channels=%23yast
 [2]: https://bugzilla.suse.com
