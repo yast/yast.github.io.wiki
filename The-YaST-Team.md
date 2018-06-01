@@ -9,7 +9,6 @@ for several services used  by the team.
 | ----------------------------------------- | ----------------------------- | -------------- | ----------------------------------------------- | --------------------------------------------------------- |
 | ![3] Ladislav Slezák                           | lslezak@suse.com              | lslezak        | [lslezak](https://github.com/lslezak/)          | [ladislavslezak](https://trello.com/ladislavslezak)       |
 | ![4] Knut Anderssen | knut.anderssen@suse.com | teclator | [teclator](https://github.com/teclator/) | [teclator](https://trello.com/teclator) |
-| ![5] Gilson Souza | gsouza@suse.com | gilson | [gilsonsouza](https://github.com/gilsonsouza/) | [gilsonsouza11](https://trello.com/gilsonsouza11) |
 | Josef Reidinger | jreidinger@suse.com | jreidinger | [jreidinger](https://github.com/jreidinger/) | [josefreidinger](https://trello.com/josefreidinger) |
 | ![6] Imobach González | igonzalezsosa@suse.com | imobach | [imobachgs](https://github.com/imobachgs/) | [imobachgonzalezsosa](https://trello.com/imobachgonzalezsosa) |
 | ![7] Ancor González | ancor@suse.com | ancorgs | [ancorgs](https://github.com/ancorgs/) | [ancorgs](https://trello.com/ancorgs) |
@@ -58,7 +57,6 @@ default (yast2-maintainers) account.*
 [2]: https://bugzilla.suse.com
 [3]: https://www.gravatar.com/avatar/13783c7ea3ff4610561f68b0131e0210?s=30
 [4]: https://trello-avatars.s3.amazonaws.com/83c40cd4b16ebf423a1d63e0c8812083/30.png
-[5]: https://trello-avatars.s3.amazonaws.com/19707d920474f21c8f5d040be9c39c33/30.png
 [6]: https://avatars0.githubusercontent.com/u/15836?s=30
 [7]: http://www.gravatar.com/avatar/fe8778f5ad62ed14be69eda1559501db?s=30
 [8]: http://www.gravatar.com/avatar/8ba33bdb9e94b501a33d67933e9a4a65?s=30
