@@ -35,7 +35,7 @@ default (yast2-maintainers) account.*
 - YaST network: *mchf*, *teclator*
 - YaST firewall: *teclator*, *mchf*
 - Package management: *lslezak*
-- SLE registration, online migration: *lslezak*
+- SLE registration, online/offline migration: *lslezak*
 - Travis integration: *lslezak*
 - Jenkins setup, package autosubmisison: *lslezak*, *jreidinger*, *imobachgs*, *ancorgs*
 - OBS/IBS setup: *lslezak*, *jreidinger*, *imobachgs*, *ancorgs*
