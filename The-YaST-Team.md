@@ -18,7 +18,7 @@ for several services used  by the team.
 | Michal Filka | mfilka@suse.com | mchf | [mchf](https://github.com/mchf) | [michalfilka](https://trello.com/michalfilka) |
 | Arvin Schnell | aschnell@suse.com | arvin | [aschnell](https://github.com/aschnell/) | [aschnell](https://trello.com/aschnell) |
 | ![10] David Díaz | dgonzalez@suse.com | dgdavid | [dgdavid](https://github.com/dgdavid/) | [diazglezdavid](https://trello.com/diazglezdavid) |
-
+| ![11] Steffen Winterfeldt | snwint@suse.com | snwint | [wfeldt](https://github.com/wfeldt) | [steffenwinterfeldt](https://trello.com/steffenwinterfeldt) |
 
 ## Contact Persons for Certain Key Areas
 
@@ -63,3 +63,4 @@ default (yast2-maintainers) account.*
 [8]: http://www.gravatar.com/avatar/8ba33bdb9e94b501a33d67933e9a4a65?s=30
 [9]: https://trello-avatars.s3.amazonaws.com/fd33191a1a3c7f8326bd5952741f444a/30.png
 [10]: https://s.gravatar.com/avatar/63dc8c13bf26a6adddc3c2b32c20f2c6?s=30
+[11]: https://s.gravatar.com/avatar/8b5badfd72c932cf36698242b1610836?s=30
