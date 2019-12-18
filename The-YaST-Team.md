@@ -1,7 +1,7 @@
 # The YaST Team
 
 Here is the list of the core YaST team members. The table contains name mapping
-for several services used  by the team.
+for several services used  by the team. If you want to know more about the Team, please have a look to our [Team Charter](https://github.com/yast/yast.github.io/wiki/YaST-Team-Charter). 
 
 <!-- Sort the lines by real name (the first name), the avatar is optional -->
 
