@@ -8,7 +8,7 @@ for several services used  by the team. If you want to know more about the Team,
 | Real Name                                 | Email/[Bugzilla][2]           | [IRC][1]       | [GitHub](https://github.com)                    | [Trello](https://trello.com)                              |
 | ----------------------------------------- | ----------------------------- | -------------- | ----------------------------------------------- | --------------------------------------------------------- |
 | ![3] Ladislav Slezák                           | lslezak@suse.com              | lslezak        | [lslezak](https://github.com/lslezak/)          | [ladislavslezak](https://trello.com/ladislavslezak)       |
-| ![4] Knut Anderssen | knut.anderssen@suse.com | teclator | [teclator](https://github.com/teclator/) | [teclator](https://trello.com/teclator) |
+| ![4] Knut Anderssen | kanderssen@suse.com | teclator | [teclator](https://github.com/teclator/) | [teclator](https://trello.com/teclator) |
 | Josef Reidinger | jreidinger@suse.com | jreidinger | [jreidinger](https://github.com/jreidinger/) | [josefreidinger](https://trello.com/josefreidinger) |
 | ![6] Imobach González | igonzalezsosa@suse.com | imobach | [imobachgs](https://github.com/imobachgs/) | [imobachgonzalezsosa](https://trello.com/imobachgonzalezsosa) |
 | ![7] Ancor González | ancor@suse.com | ancorgs | [ancorgs](https://github.com/ancorgs/) | [ancorgs](https://trello.com/ancorgs) |
