@@ -57,7 +57,7 @@ default (yast2-maintainers) account.*
 [1]: https://webchat.freenode.net/?channels=%23yast
 [2]: https://bugzilla.suse.com
 [3]: https://www.gravatar.com/avatar/13783c7ea3ff4610561f68b0131e0210?s=30
-[4]: https://trello-avatars.s3.amazonaws.com/83c40cd4b16ebf423a1d63e0c8812083/30.png
+[4]: hhttps://avatars1.githubusercontent.com/u/7056681?s=30
 [6]: https://avatars0.githubusercontent.com/u/15836?s=30
 [7]: http://www.gravatar.com/avatar/fe8778f5ad62ed14be69eda1559501db?s=30
 [8]: http://www.gravatar.com/avatar/8ba33bdb9e94b501a33d67933e9a4a65?s=30
