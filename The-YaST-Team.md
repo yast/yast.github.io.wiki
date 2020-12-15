@@ -73,7 +73,7 @@ Because the number of bugs reported is high, the effort to clean up and reassign
 
 Whence, we introduce a round-robin schedule of persons responsible for cleaning up the bugs. For each period, there is a primary and a backup "person of the month". Also, there are several people watching the mailing list all the time and they help in case of bugstorms. Of course "person of the month" can ask himself for help.
 
-= Tasks of the yast2-maintainer-assigned person =
+## Tasks of the yast2-maintainer-assigned person
 
 * triage the bugs
 * resolve the bug if trivial (like DUPLICATE, INVALID, FEATURE)
@@ -81,7 +81,7 @@ Whence, we introduce a round-robin schedule of persons responsible for cleaning 
 * reassign to the respective package maintainer if the bug is not in YaST (use "osc bugowner" or "osc maintainer", if unsure just change the Component and reset the assignee to default)
 * reassign to the right YaST account ("yast-internal@suse.de" or "yast-community@opensuse.org" for low priority bugs/features which won't be handled by the YaST team)
 * set the priority if the default P5 is set, use common sense, crashes, data loss, release blockers... = P1/P2, normal bugs = P3, minor issues and features = P4
-* create a card in Trello (use the [https://github.com/mvidner/ytrello ytrello tool] or an [https://github.com/lslezak/monkey_scripts#trello-integration user browser script]), move the urgent issues (L3s, P1s if marked as urgent by PMs) to the current sprint and add ''Underwaterline'' and ''Fast-track'' labels
+* create a card in Trello (use the [ytrello tool](https://github.com/mvidner/ytrello)  or an [user browser script](https://github.com/lslezak/monkey_scripts#trello-integration) ), move the urgent issues (L3s, P1s if marked as urgent by PMs) to the current sprint and add *Underwaterline* and *Fast-track* labels
 * for L3s find a "volunteer" to work on it (ask on IRC or cooperate with the PO to find the correct person, try spreading the workload across the team)
 * make sure the product, version and architecture is correct
 * be a bit more aggressive with closing bugs as WONTFIX/INVALID (unsupported scenarios, easy workarounds available, very specific corner cases, too complicated features which make sense only for a very limited target audience...), esp. with P4 bugs, we have too many bugs open...
@@ -90,7 +90,7 @@ Whence, we introduce a round-robin schedule of persons responsible for cleaning 
 * cca 3 working days before the end of month inform the new yast2-maintainers to get ready
 * NEEDINFO bugs on yast-maintainers or yast-internal: set needinfo on expert from YaST team.
 
-= Schedule =
+### Schedule
 
 | Period | Person | Backup |
 | ------ | ------ | ------ |
@@ -116,31 +116,12 @@ Whence, we introduce a round-robin schedule of persons responsible for cleaning 
 | Sprint 119 & 120 | huha | ancor |
 | Sprint 121 & 122 | ancor | lslezak |
 | Sprint 123 & 124 | lslezak | snwint |
-| | Sprint 125 & 126
-| | snwint
-| | imo
-|-
-| | Sprint 127 & 128
-| | imo
-| | jreidinger
-|-
-| | Sprint 129 & 130
-| | jreidinger
-| | david
-|-
-| | Sprint 131 & 132
-| | david
-| | mfilka
-|-
-| | Sprint 133 & 134
-| | mfilka
-| | knut
-|-
-| | Sprint 135 & 136
-| | knut
-| |
-|-
-|}
+| Sprint 125 & 126 | snwint | imo |
+| Sprint 127 & 128 | imo | jreidinger |
+| Sprint 129 & 130 | jreidinger | david |
+| Sprint 131 & 132 | david | mfilka |
+| Sprint 133 & 134 | mfilka | knut |
+| Sprint 135 & 136 | knut | |
 
 ### Ruby script used to generate the list
 
