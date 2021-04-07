@@ -68,14 +68,31 @@ The mission of the Team to achieve our goals is:
 
 And how can we achieve all that?
 
-* Get information from different sources and share them: talk to each other, talk to sales, talk to customers.
-
-* Insist on use-cases. If that does not work, define your use-case and ask for confirmation.
+* Get information from different sources and share them.
 
 * Re-evaluate if our current approaches are still the best (e.g. classical installer vs. image deployment).
 
 * Remove deprecated and obsolete software, trying to keep focused on what is still relevant and useful.
 
-* Offer good documentation, examples and direct help.
+* Offer good documentation, examples, direct help and support for L3, customers, etc.
+
+* Look at how other projects or communities solve similar problems.
+
+* Use learning and innovation time to improve our solutions.
 
 * Spread the word (e.g., blog).
+
+
+## Scope of the Team
+
+In general, the team is in charge of:
+
+* Bare metal OS installation and upgrade, including special architectures and special hardware.
+
+* OS installation and upgrade on virtual machines.
+
+* Single machine unattended installation/upgrade and small-scale automation.
+
+* Configuration of a running system.
+
+* For both SLE and openSUSE products.
