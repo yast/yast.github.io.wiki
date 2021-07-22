@@ -118,9 +118,18 @@ Whence, we introduce a round-robin schedule of persons responsible for cleaning 
 | Sprint 123 & 124 | snwint | imo |
 | Sprint 125 & 126 | imo | jreidinger |
 | Sprint 127 & 128 | jreidinger | david |
-| Sprint 129 & 130 | david | mfilka |
-| Sprint 131 & 132 | mfilka | knut |
-| Sprint 133 & 134 | knut | |
+| Sprint 129 & 130 | david | knut |
+| Sprint 131 & 132 | knut | mfilka |
+| Sprint 133 & 134 | mfilka | jilopez |
+| Sprint 135 & 136 | jilopez | huha |
+| Sprint 137 & 138 | huha | david |
+| Sprint 139 & 140 | david | lslezak |
+| Sprint 141 & 142 | lslezak | ancor |
+| Sprint 143 & 144 | ancor | jreidinger |
+| Sprint 145 & 146 | jreidinger | snwint |
+| Sprint 147 & 148 | snwint | imo |
+| Sprint 149 & 150 | imo | mvidner |
+| Sprint 151 & 152 | mvidner |  |
 
 ### Ruby script used to generate the list
 
@@ -131,9 +140,7 @@ people = [
   { name: "david",      location: :canary,  network: false },
   { name: "ancor",      location: :canary,  network: false },
   { name: "jilopez",    location: :canary,  network: false },
-  { name: "aschnell",   location: :germany, network: false },
   { name: "huha",       location: :germany, network: false },
-  { name: "schubi",     location: :germany, network: false },
   { name: "snwint",     location: :germany, network: false },
   { name: "mfilka",     location: :czechia, network: true  },  
   { name: "jreidinger", location: :czechia, network: true  },  
