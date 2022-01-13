@@ -122,14 +122,14 @@ Whence, we introduce a round-robin schedule of persons responsible for cleaning 
 | Sprint 131 & 132 | mfilka | knut |
 | Sprint 133 & 134 | knut | jilopez |
 | Sprint 135 & 136 | jilopez | huha |
-| Sprint 137 & 138 | huha | david |
-| Sprint 139 & 140 | david | lslezak |
-| Sprint 141 & 142 | lslezak | ancor |
-| Sprint 143 & 144 | ancor | jreidinger |
-| Sprint 145 & 146 | jreidinger | snwint |
-| Sprint 147 & 148 | snwint | imo |
-| Sprint 149 & 150 | imo | mvidner |
-| Sprint 151 & 152 | mvidner |  |
+| Sprint 137 & Chirstmas | huha | david |
+| Sprint 138 & 139 | david | lslezak |
+| Sprint 140 & 141 | lslezak | ancor |
+| Sprint 142 & 143 | ancor | jreidinger |
+| Sprint 144 & 145 | jreidinger | snwint |
+| Sprint 146 & 147 | snwint | imo |
+| Sprint 148 & 149 | imo | mvidner |
+| Sprint 150 & 151 | mvidner |  |
 
 ### Ruby script used to generate the list
 
