@@ -18,9 +18,6 @@ sudo umount /var/tmp/build-root/
 
 1GB is enough for vast majority of YaST packages but in some cases you might need to use a bigger RAM disk.
 
-Note: `rake osc:build` uses a directory depending on the build target, e.g. `/var/tmp/build-root-openSUSE_Factory` or `/var/tmp/build-root-SLE-12-SP2-GA`. So adapt the mount command accordingly or use
-`rake osc:build["--root=/var/tmp/build-root/"]` command for building.
-
 
 ### Build an YaST Package Chain from Sources
 
@@ -87,18 +84,11 @@ Y2STYLE=installation.qss yast2 repositories
 
 # Miscellaneous
 
-## Shared VNC Session
+## Timestamping STDOUT
 
-For sharing a session (e.g. for a demo or presentation)
-
-```sh
-# force always shared, otherwise only one person could connect or "-shared"
-# option for vncviewer would be needed
-vncserver :1 -AlwaysShared
-# use the specified desktop instead of the default
-WINDOWMANAGER=icewm vncserver :1 -AlwaysShared
-# force the initial screen resolution
-WINDOWMANAGER=icewm vncserver :1 -geometry 1024x768 -AlwaysShared
+```
+# zypper in moreutils
+unbuffer <command> | ts -s %.s
 ```
 
 ## Screen Recording
