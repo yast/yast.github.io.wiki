@@ -49,6 +49,14 @@ To include a new `control.xml` put it into `inst-sys` directory and then use
 mkdud --create dud.cpio.gz --dist sle12 my_updated_package.rpm inst-sys
 ```
 
+## Expand RPM Macros in a Spec File
+
+Expanding the RPM `%macros` in a specfile:
+
+```shell
+rpmspec --parse *.spec
+```
+
 # Code
 
 ## Conflicting Class Names
@@ -86,9 +94,24 @@ Y2STYLE=installation.qss yast2 repositories
 
 ## Timestamping STDOUT
 
-```
-# zypper in moreutils
+Print time stamp for each STDOUT line to see how long does it take to print some line from program start or since printing the previous line.
+
+Install the `moreutils` package(`zypper in moreutils`).
+
+```shell
+# time from start
+<command> | ts -s %.s
+# time for each line
+<command> | ts -i %.s
+# if the <command> uses STDOUT buffering you might disable
+# that with some command line option or you might try the `unbuffer` tool
 unbuffer <command> | ts -s %.s
+```
+
+Example to find long running unit tests:
+
+```shell
+rake test:unit | ts -i %.s
 ```
 
 ## Screen Recording
