@@ -131,6 +131,29 @@ See more at [Registration Wiki](https://github.com/yast/yast-registration/wiki)
 - Start the installation
 - You should see the boot process and then textmode YaST installer in the serial console terminal. Install the system as usually, there is nothing specific to serial console installation (besides it is in textmode).
 
+# Testing
+
+## Simple Web Server
+
+If you need to quickly run a web server to serve a testing AutoYaST profile or installation repository at [http://localhost:8000/](http://localhost:8000/)
+
+```shell
+ruby -run -ehttpd . -p8000
+```
+
+To use HTTPS ([https://localhost:8000/](https://localhost:8000/)) run
+
+```shell
+# generate a random SSL certificate at every start
+ruby -r webrick/https -e 'WEBrick::HTTPServer.new(Port: 8000, DocumentRoot: ".", SSLEnable: true, SSLCertName: [["CN", "localhost", OpenSSL::ASN1::PRINTABLESTRING]]).start'
+# use a custom certificate and key
+ruby -r webrick/https -e 'WEBrick::HTTPServer.new(Port: 8000, DocumentRoot: ".", SSLEnable: true, SSLCertificate: OpenSSL::X509::Certificate.new(File.read("cert.pem")), SSLPrivateKey: OpenSSL::PKey::RSA.new(File.read("key.pem"))).start'
+```
+
+## RPM Repository
+
+- [Signed empty RPM repository](https://github.com/lslezak/empty_repo) suitable for testing in YaST
+
 # Miscellaneous
 
 ## Timestamping STDOUT
