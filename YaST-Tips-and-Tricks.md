@@ -204,3 +204,75 @@ http://solutionoptimist.com/2013/12/28/awesome-github-tricks/).
 ## Useful Links
 
 * [New kbd Package vs. kbd-legacy](https://gist.github.com/shundhammer/099aee2c84c24bb155805cd7ef23c515)
+
+## Quick Docker Crash Course
+
+### Terminology
+
+- **image** - root filesystem with some additional attributes
+ (e.g. the default environment variables), changes done by a container are local
+- **container** - running instance using a Docker image, each instance has
+  its own writable overlay so they cannot change the original image or affect
+  the other containers using the same image
+- **volume** - special directory in the container tree which is mapped to a host
+  directory (outside the Docker image), can be used for persistent data or for
+  sharing data between several containers
+
+See more in the [Docker Glossary](https://docs.docker.com/glossary/).
+
+### Links
+
+- [Docker Home Page](https://www.docker.com/)
+- [Dockerfile reference](https://docs.docker.com/engine/reference/builder/)
+- [Docker Run reference](https://docs.docker.com/engine/reference/run/)
+- [Docker Hub](https://hub.docker.com/) - the default image repository
+
+### Installation
+
+- Install Docker: `sudo zypper in docker`
+- Start the Docker service `sudo systemctl start docker`
+- Start it at boot `sudo systemctl enable docker`
+- Add yourselves into the `docker` user groups otherwise you will need to run all 
+  commands below as the `root` user: `` sudo usermod -a -G docker `whoami` ``
+
+### Basic Docker Commands
+
+- `docker build -t <tag> . ` build an image from `Dockerfile`,
+  the last argument is a directory with `Dockerfile`. The build steps are cached,
+  repeated builds use the previous results if possible.
+- `docker images` prints the locally available images (built or downloaded)
+- `docker pull` downlod an image from a server
+- `docker run -it --rm <image> <command>` start a new container
+  (`-i` interactive, `-t` use a TTY, `--rm` remove the container after exiting,
+  see the [Docker Run reference](https://docs.docker.com/engine/reference/run/))
+- `docker ps` prints containers (`-a` also stopped)
+
+### Examples
+
+- `docker run -it -p 8080:80 nginx` download and run the nginx container
+  (to check open [http://localhost:8080](http://localhost:8080))
+- `docker run -it -p 3306:3306 -e MYSQL_ROOT_PASSWORD=123 mysql` start an MySQL
+  server, connect with `mysql -h 127.0.0.1 -u root -p` shutdown using 
+  the `mysqladmin -h 127.0.0.1 -u root -p shutdown` command
+
+### Tips & Tricks
+
+- `CTRL-p` `CTRL-q` detach from terminal (in TTY mode)
+- `docker attach <container>` attach back
+- `docker top <container>`
+- `docker stats <container>`
+- `docker commit` save result of a stopped container, make the changes permanent
+
+### Cleanup
+
+- `docker rm <container>` remove a container
+- `docker rmi <image>` remove an image
+- `docker images -q --filter "dangling=true" | xargs docker rmi` remove unused images
+
+### Big Cleanup
+
+Be careful when running these:
+
+- `` docker rm `docker ps -a -q` `` removes **all** containers
+- `` docker rm `docker ps -f "status=exited" -q` `` removes **all exited** containers
+- `` docker rmi `docker images -q` `` removes **all** images
