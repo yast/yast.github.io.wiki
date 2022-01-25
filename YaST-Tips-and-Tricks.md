@@ -73,6 +73,7 @@ Be careful when referring to these classes:
 # YaST at Installation
 
 - [Installer self-update](https://github.com/yast/yast-installation/blob/master/doc/SELF_UPDATE.md)
+- [yupdate - update the installer from GitHub](https://github.com/yast/yast-installation/blob/master/doc/yupdate.md)
 
 # YaST at Run Time
 
