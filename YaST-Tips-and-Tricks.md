@@ -70,6 +70,10 @@ Be careful when referring to these classes:
 - `FileUtils`
 - ???
 
+# YaST at Installation
+
+- [Installer self-update](https://github.com/yast/yast-installation/blob/master/doc/SELF_UPDATE.md)
+
 # YaST at Run Time
 
 ## YaST Installation Theme
@@ -80,6 +84,28 @@ Using the YaST installation theme in a running system:
 Y2STYLE=installation.qss yast2 repositories
 ```
 
+# Registration
+
+- [Using SMT or other registration server](https://github.com/yast/yast-registration/wiki/Changing-the-Registration-Server)
+- [AutoYaST extension identifiers for SLES](https://github.com/yast/yast-registration/wiki/Available-SCC-Extensions-for-Use-in-Autoyast)
+- [Loading registration codes from an USB flash disc](https://github.com/yast/yast-registration/wiki/Loading-Registration-Codes-From-an-USB-Storage-(Flash-Drive-HDD))
+- [OpenSSL certificates](https://github.com/yast/yast-registration/wiki/OpenSSL-Certificates)
+- [Testing registration codes](https://github.com/yast/yast-registration/wiki/Testing-Registration-Codes)
+
+See more at [Registration Wiki](https://github.com/yast/yast-registration/wiki)
+
+# Migration
+
+- [How to Debug Migration Problems](https://github.com/yast/yast-migration/wiki/Debugging)
+
+# AutoYaST
+
+- [Example AutoYaST Profiles](https://autoyast.github.io/)
+
+# Package Management
+
+- [Example Code for initializing libzypp from YaST](https://github.com/yast/yast-pkg-bindings/wiki/Code-Snippets)
+
 # Virtualization
 
 ## VirtualBox Remote Display
@@ -89,6 +115,20 @@ Y2STYLE=installation.qss yast2 repositories
 - Make sure `krdc` package is installed
 - Connect to the VM using command `krdc rdp://localhost:3389`
 
+## Emulating a Serial Console in VirtualBox
+
+- Install the `socat` utility (`zypper in socat`) in the host system
+- Create a new virtual machine in VirtualBox, configure it for installing the requested
+  product (i.e. add the selected ISO image as a virtual CD drive)
+- In "Settings" -> "Serial Ports" set "Enable Serial Port", "Port Number": COM1,
+  "Port Mode": "Host Pipe" Select "Create Pipe" checkbox, enter path to the created pipe file in
+  "Port/File Path" (e.g. `/home/user/com1`)
+- Boot the machine
+- In the host run command `socat unix-connect:/home/user/com1 stdio,raw,echo=0,icanon=0`
+  in a terminal (replace `/home/user` by the path set in the serial port config)
+- In the VM boot prompt add `console=ttyS0,115200` option (or you can enter that using the text menu in the serial console)
+- Start the installation
+- You should see the boot process and then textmode YaST installer in the serial console terminal. Install the system as usually, there is nothing specific to serial console installation (besides it is in textmode).
 
 # Miscellaneous
 
@@ -113,6 +153,10 @@ Example to find long running unit tests:
 ```shell
 rake test:unit | ts -i %.s
 ```
+
+## Debugging SSL Problems
+
+- [SSL Debugging Hints](https://github.com/yast/yast-registration/wiki/OpenSSL-Debugging-Hints)
 
 ## Screen Recording
 
