@@ -201,3 +201,6 @@ The solution is to attach the assets into a GitHub issue and link them from
 elsewhere. See [this article for the details](
 http://solutionoptimist.com/2013/12/28/awesome-github-tricks/).
 
+## Useful Links
+
+* [New kbd Package vs. kbd-legacy](https://gist.github.com/shundhammer/099aee2c84c24bb155805cd7ef23c515)
