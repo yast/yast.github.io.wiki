@@ -203,7 +203,8 @@ http://solutionoptimist.com/2013/12/28/awesome-github-tricks/).
 
 ## Useful Links
 
-* [New kbd Package vs. kbd-legacy](https://gist.github.com/shundhammer/099aee2c84c24bb155805cd7ef23c515)
+- [New kbd Package vs. kbd-legacy](https://gist.github.com/shundhammer/099aee2c84c24bb155805cd7ef23c515)
+- [GitHub keyboard shortcuts](https://docs.github.com/en/get-started/using-github/keyboard-shortcuts)
 
 ## Quick Docker Crash Course
 
