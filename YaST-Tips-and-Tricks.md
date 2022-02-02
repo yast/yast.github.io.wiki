@@ -205,6 +205,8 @@ http://solutionoptimist.com/2013/12/28/awesome-github-tricks/).
 
 - [New kbd Package vs. kbd-legacy](https://gist.github.com/shundhammer/099aee2c84c24bb155805cd7ef23c515)
 - [GitHub keyboard shortcuts](https://docs.github.com/en/get-started/using-github/keyboard-shortcuts)
+- [NCurses debugging script](https://bugzilla.suse.com/show_bug.cgi?id=1195046#c9)
+- [Libzypp solver flags in `y2log`](https://github.com/openSUSE/libzypp/wiki/The-Solver-Status-Flags)
 
 ## Quick Docker Crash Course
 
