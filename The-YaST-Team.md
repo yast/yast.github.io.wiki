@@ -125,7 +125,7 @@ Whence, we introduce a round-robin schedule of persons responsible for cleaning 
 | Sprint 137 & Christmas | huha | david |
 | Sprint 138 | david | lslezak |
 | Sprint 139 & 140 | lslezak | ancor |
-| Sprint 141 & 142 | ancor | jreidinger |
+| Start 21022022 | ancor | jreidinger |
 | Sprint 143 & 144 | jreidinger | snwint |
 | Sprint 145 & 146 | snwint | imo |
 | Sprint 147 & 148 | imo | mvidner |
