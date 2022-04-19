@@ -127,7 +127,7 @@ Whence, we introduce a round-robin schedule of persons responsible for cleaning 
 | Sprint 139 & 140 | lslezak | ancor |
 | Start 21022022 | ancor | jreidinger |
 | Start 21032022 | snwint | jreidinger |
-| Sprint 145 & 146 | jreidinger | imo |
+| Start 19042022 | jreidinger | imo |
 | Sprint 147 & 148 | imo | mvidner |
 | Sprint 149 & 150 | mvidner |  |
 
