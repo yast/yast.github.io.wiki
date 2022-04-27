@@ -16,7 +16,6 @@ for several services used  by the team. If you want to know more about the Team,
 | ![9] Stefan Hundhammer | shundhammer@suse.de | HuHa | [shundhammer](https://github.com/shundhammer/) | [shundhammer](https://trello.com/shundhammer) |
 | Martin Vidner | mvidner@suse.com | mvidner | [mvidner](https://github.com/mvidner) | [martinvidner](https://trello.com/martinvidner) |
 | Michal Filka | mfilka@suse.com | mchf | [mchf](https://github.com/mchf) | [michalfilka](https://trello.com/michalfilka) |
-| Arvin Schnell | aschnell@suse.com | arvin | [aschnell](https://github.com/aschnell/) | [aschnell](https://trello.com/aschnell) |
 | ![10] David Díaz | dgonzalez@suse.com | dgdavid | [dgdavid](https://github.com/dgdavid/) | [diazglezdavid](https://trello.com/diazglezdavid) |
 | ![11] Steffen Winterfeldt | snwint@suse.com | snwint | [wfeldt](https://github.com/wfeldt) | [steffenwinterfeldt](https://trello.com/steffenwinterfeldt) |
 
@@ -52,7 +51,6 @@ default (yast2-maintainers) account.*
 - Storage (partitioner, partitioning proposal, etc.): *ancorgs*, *jilopez*
 - Storage (libstorage-ng): *aschnell*
 - YaST2-Country (keyboard, language, etc.): *ancorgs*
-- snapper: *aschnell*
 
 [1]: https://webchat.freenode.net/?channels=%23yast
 [2]: https://bugzilla.suse.com
@@ -152,7 +150,7 @@ people = [
 first_name = "mfilka"
 
 # Those were the last ones in the previous list, they deserve some rest
-not_at_beginning = ["jilopez", "snwint", "mvidner", "schubi"]
+not_at_beginning = ["jilopez", "snwint", "mvidner"]
 
 def valid_pair?(pair)
   return false if pair.all? { |p| p[:network] }
