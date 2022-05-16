@@ -126,7 +126,7 @@ Whence, we introduce a round-robin schedule of persons responsible for cleaning 
 | Start 21022022 | ancor | jreidinger |
 | Start 21032022 | snwint | jreidinger |
 | Start 19042022 | jreidinger | imo |
-| Sprint 147 & 148 | imo | mvidner |
+| Start 16052022 | imo | mvidner |
 | Sprint 149 & 150 | mvidner |  |
 
 ### Ruby script used to generate the list
