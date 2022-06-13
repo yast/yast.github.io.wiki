@@ -123,11 +123,11 @@ Whence, we introduce a round-robin schedule of persons responsible for cleaning 
 | Sprint 137 & Christmas | huha | david |
 | Sprint 138 | david | lslezak |
 | Sprint 139 & 140 | lslezak | ancor |
-| Start 21022022 | ancor | jreidinger |
-| Start 21032022 | snwint | jreidinger |
-| Start 19042022 | jreidinger | imo |
-| Start 16052022 | imo | mvidner |
-| Start 19062022 | mvidner | jilopez |
+| Start 2022-02-21 | ancor | jreidinger |
+| Start 2022-03-21 | snwint | jreidinger |
+| Start 2022-04-19 | jreidinger | imo |
+| Start 2022-05-16 | imo | mvidner |
+| Start 2022-06-19 | mvidner | jilopez |
 |  | jilopez | mfilka |
 |  | mfilka | huha |
 |  | huha | imo |
