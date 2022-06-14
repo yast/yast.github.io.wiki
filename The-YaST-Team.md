@@ -127,19 +127,17 @@ Whence, we introduce a round-robin schedule of persons responsible for cleaning 
 | Start 2022-03-21 | snwint | jreidinger |
 | Start 2022-04-19 | jreidinger | imo |
 | Start 2022-05-16 | imo | mvidner |
-| Start 2022-06-19 | mvidner | jilopez |
-|  | jilopez | mfilka |
-|  | mfilka | huha |
-|  | huha | imo |
-|  | imo | mvidner |
-|  | mvidner | david |
-|  | david | snwint |
-|  | snwint | knut |
-|  | knut | lslezak |
-|  | lslezak | ancor |
-|  | ancor | jreidinger |
-|  | jreidinger |  |
-
+| Start 2022-06-13 | mvidner | david |
+| | david | mfilka |
+| | mfilka | knut |
+| | knut | huha |
+| | huha | jilopez |
+| | jilopez | lslezak |
+| | lslezak | ancor |
+| | ancor | snwint |
+| | snwint | jreidinger |
+| | jreidinger | imo |
+| | imo | mvidner |
 
 ### Ruby script used to generate the list
 
