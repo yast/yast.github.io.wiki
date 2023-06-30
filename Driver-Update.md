@@ -46,6 +46,15 @@ or in the mkdud manual page (`man mkdud`).
 The DUD archive is a compressed CPIO archive, you can easily inspect the content
 if needed.
 
+### Dependencies
+
+The process for creating and later applying the driver update does not check
+the package dependencies. If an updated packages requires has new or different
+dependencies they need to be added to the DUD manually.
+
+Be careful when building the updated packages against updated libraries, they
+need to be included in the DUD as well.
+
 ## Using a Driver Update
 
 Driver update is triggered by the `dud` boot option. The `dud` should point
@@ -66,6 +75,28 @@ Using a DUD archive:
 ```
 dud=http://example.com/dud.cpio.gz
 ```
+
+Using a DUD from local disk or USB drive, using the kernel name:
+```
+dud=hd:/dev/sdb1/dud.cpio.gz
+```
+
+That is a bit fragile if there are multiple disks in the system, the Linux
+kernel might assign different names at each boot. To have more stable names use
+the filesystem label (`DUD` in this case):
+```
+dud=hd:/dud.cpio.gz?device=*label/DUD
+```
+
+To create or modify the label use the tool specific for the used filesystem.
+Examples for setting the `DUD` label for the `/dev/sdb1` device:
+
+- `dosfslabel /dev/sdb1 DUD` - USB flash disk with FAT filesystem (the default)
+- `e2label /dev/sdb1 DUD` - disk with Ext2/3/4 filesystem
+- `xfs_admin -L DUD /dev/sdb1` - disk with XFS filesystem
+- `btrfs filesystem label /dev/sdb1 DUD` - disk with Btrfs filesystem
+
+To see labels for all disks in the system use the `lsblk -f` command.
 
 See the [documentation](https://en.opensuse.org/SDB:Linuxrc#Parameter_Reference)
 for the complete list supported URLs. See more details in the [Linuxrc
