@@ -24,9 +24,12 @@ https://software.opensuse.org/package/mkdud) tool.
 
 
 ```shell
-# create a DUD file from an RPM package
+# create a DUD file from an RPM package for SLES/SLED 15
 mkdud --create dud.cpio.gz --dist sle15 package.rpm
 ```
+
+Use `--dist leap15.5` when building DUD for openSUSE Leap. Run `man mkdud`
+to see more details.
 
 You can also patch a file in the installer which is not part of any package. For
 example to include a new `control.xml` file put it into the `inst-sys` directory
@@ -37,7 +40,8 @@ and then use
 mkdud --create dud.cpio.gz --dist sle15 package.rpm inst-sys
 ```
 
-See more details in the [mkdud documentation](https://github.com/openSUSE/mkdud).
+See more details in the [mkdud documentation](https://github.com/openSUSE/mkdud)
+or in the mkdud manual page (`man mkdud`).
 
 The DUD archive is a compressed CPIO archive, you can easily inspect the content
 if needed.
