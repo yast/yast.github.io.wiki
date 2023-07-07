@@ -99,7 +99,7 @@ Examples for setting the `DUD` label for the `/dev/sdb1` device:
 To see labels for all disks in the system use the `lsblk -f` command.
 
 See the [documentation](https://en.opensuse.org/SDB:Linuxrc#Parameter_Reference)
-for the complete list supported URLs. See more details in the [Linuxrc
+for the complete list of supported URLs. See more details in the [Linuxrc
 documentation](https://en.opensuse.org/Linuxrc#p_driverupdate).
 
 ### Security Note
