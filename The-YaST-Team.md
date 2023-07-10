@@ -140,11 +140,11 @@ Whence, we introduce a round-robin schedule of persons responsible for cleaning 
 | | ~~mvidner~~ | ~~david~~ |
 | | ~~david~~ | ~~mfilka~~ |
 | Start 2023-06-12 | mvidner | mfilka |
-| Start 2023-07-10 | huha | knut |
+| Start 2023-07-10 | mfilka | knut |
 | | knut | huha |
-| | mfilka | lslezak |
-| | lslezak | jilopez |
-| | jilopez | ancor |
+| | huha | jilopez |
+| | jilopez | lslezak |
+| | lslezak | ancor |
 | | ancor | jreidinger |
 | | jreidinger | imo |
 
