@@ -140,14 +140,13 @@ Whence, we introduce a round-robin schedule of persons responsible for cleaning 
 | | ~~mvidner~~ | ~~david~~ |
 | | ~~david~~ | ~~mfilka~~ |
 | Start 2023-06-12 | mvidner | mfilka |
-| | mfilka | knut |
+| Start 2023-07-10 | huha | knut |
 | | knut | huha |
-| | huha | jilopez |
-| | jilopez | lslezak |
-| | lslezak | ancor |
+| | mfilka | lslezak |
+| | lslezak | jilopez |
+| | jilopez | ancor |
 | | ancor | jreidinger |
 | | jreidinger | imo |
-
 
 ### Ruby script used to generate the list
 
