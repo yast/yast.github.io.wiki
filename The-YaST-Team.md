@@ -148,7 +148,7 @@ Whence, we introduce a round-robin schedule of persons responsible for cleaning 
 | Start 2023-12-11| ancor | jreidinger |
 | Start 2024-01-09| jreidinger | imo |
 | Start 2024-02-05 | imo | mvidner |
-| | mvidner | david |
+| Start 2024-03-04 | mvidner | david |
 | | david | mfilka |
 | | mfilka | knut |
 | | knut | huha |
