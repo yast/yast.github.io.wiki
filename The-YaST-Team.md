@@ -150,7 +150,7 @@ Whence, we introduce a round-robin schedule of persons responsible for cleaning 
 | Start 2024-02-05 | imo | mvidner |
 | Start 2024-03-04 | mvidner | david |
 | Start 2024-04-02 | david | mfilka |
-| | mfilka | knut |
+| Start 2024-04-29 | mfilka | knut |
 | | knut | huha |
 | | huha | jilopez |
 | | jilopez | lslezak |
