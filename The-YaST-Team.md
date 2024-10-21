@@ -155,7 +155,16 @@ Whence, we introduce a round-robin schedule of persons responsible for cleaning 
 | Start 2024-07-01 | huha | jilopez |
 | Start 2024-08-27 | jilopez | lslezak |
 | Start 2024-09-23 | lslezak | ancor |
-| | ancor | jreidinger |
+| Start 2024-10-21 | ancor | jreidinger |
+| | jreidinger | imo |
+| | imo | mvidner |
+| | mvidner | david |
+| | david | mfilka |
+| | mfilka | knut |
+| | knut | huha |
+| | huha | jilopez |
+| | jilopez | lslezak |
+| | lslezak | ancor |
 
 ### Ruby script used to generate the list
 
